@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HRMS Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <h2>HRMS Management</h2>
+
+    <input type="text" placeholder="Search modules..." class="search">
+
+    <div class="top-right">
+      <span class="notification">🔔 <b>3</b></span>
+      <span class="user">Welcome, Admin</span>
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+  </header>
+
+  <!-- MODULE GRID -->
+  <main class="dashboard">
+
+    <div class="card" onclick="openModule('dashboard')">
+      📊
+      <h3>Dashboard</h3>
+    </div>
+
+    <div class="card" onclick="openModule('employee')">
+      👥
+      <h3>Employee Management</h3>
+    </div>    
+
+    <div class="card" onclick="openModule('hiring')">
+      ➕
+      <h3>Employee Hiring</h3>
+    </div>
+
+    <div class="card" onclick="openModule('probation')">
+      🕒
+      <h3>Probation Management</h3>
+    </div>
+
+    <div class="card" onclick="openModule('training')">
+      🎓
+      <h3>Training Management</h3>
+    </div>
+
+    <div class="card" onclick="openModule('performance')">
+      ⭐
+      <h3>Performance Evaluation</h3>
+    </div>
+
+    <div class="card" onclick="openModule('leave')">
+      📅
+      <span class="badge">5 pending</span>
+      <h3>Leave Management</h3>
+    </div>
+
+    <div class="card" onclick="openModule('leaveloan/advance')">
+      💳
+      <span class="badge">5 pending</span>
+      <h3>Loan/Advance Management</h3>
+    </div>    
+
+    <div class="card" onclick="openModule('attendance')">
+      ⏱️
+      <h3>Attendance</h3>
+    </div>
+
+    <div class="card" onclick="openModule('payroll')">
+      💰
+      <h3>Payroll</h3>
+    </div>
+
+    <div class="card" onclick="openModule('settings')">
+      ⚙️
+      <h3>System Settings</h3>
+    </div>
+
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
